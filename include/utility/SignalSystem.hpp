@@ -6,7 +6,7 @@
 /*   By: dgibrat <dgibrat@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/12 20:20:57 by dgibrat           #+#    #+#             */
-/*   Updated: 2026/03/12 20:33:36 by dgibrat          ###   ########.fr       */
+/*   Updated: 2026/03/14 12:37:30 by dgibrat          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,6 @@ class SignalSystem {
 	static volatile sig_atomic_t running;
 
    public:
-	/* ----------------- METHODS --------------------n*/
 	static void setupSignalSystem();
 	static void handlerSigintSignal(int sig);
 
